@@ -95,7 +95,7 @@ If the user can't afford anything, it returns a clear error with how many more p
 
 ## Video Walkthrough
 
-[Add your video link here]
+https://youtu.be/pFMG4CEexVY
 
 ## Folder Structure
 
